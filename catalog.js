@@ -1,5 +1,13 @@
 // Catálogo de referencia — TODOS los datos son ficticios (solo demostración).
 // Se puede reemplazar este archivo sin modificar app.js.
+// Países y factores de ajuste — TAMBIÉN FICTICIOS (solo demostración).
+// El factor multiplica el precio de referencia y sus límites. El primer país es el predeterminado.
+const COUNTRIES = [
+  { id: "US", nombre: "Estados Unidos", factor: 1.00 },
+  { id: "MX", nombre: "México", factor: 0.80 },
+  { id: "DO", nombre: "República Dominicana", factor: 0.90 }
+];
+
 const CATALOG = [
   {
     id: "REF-001",

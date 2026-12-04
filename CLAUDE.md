@@ -95,9 +95,18 @@ Para las partidas comparables, los límites son inclusivos:
 - Interpretación automática de cotizaciones o uso de IA
 - Reconocimiento de texto en PDFs escaneados
 - Precios en línea o APIs de costos
-- Ajustes por país
+- Ajustes por país (salvo la excepción autorizada de la sección 9.1)
 - Cuentas de usuario y guardado de expedientes o historiales
 - Exportación a Excel
+
+### 9.1 Excepción autorizada: ajuste de precios por país (mejora demostrativa)
+El usuario autoriza expresamente esta mejora como excepción a la sección 9, para la presentación del curso:
+- **Países:** solo Estados Unidos, México y República Dominicana.
+- **Factores ficticios:** Estados Unidos 1.00, México 0.80, República Dominicana 0.90. Son datos demostrativos y deben identificarse como ficticios en el catálogo y en la interfaz.
+- Los factores van en `catalog.js`, separados de la lógica, igual que el resto de los datos de referencia.
+- No se añaden otros países, monedas, conversiones de divisas, APIs ni librerías.
+- La aplicación debe seguir funcionando con Estados Unidos (factor 1.00) como valor por defecto, de modo que los casos de prueba de la sección 12 mantengan sus resultados.
+- Los detalles de aplicación (qué valores se ajustan y cómo se muestran) se aprueban en el plan de implementación antes de escribir código.
 
 ## 10. Etapas de desarrollo
 1. **Etapa 1:** estructura de la página, catálogo demostrativo, ingreso de partidas y cálculos.
